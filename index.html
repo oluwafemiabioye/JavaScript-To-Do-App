@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>TO-DO APP</title>
+</head>
+<body>
+	<h2>TO-DO LIST APP</h2>
+	<input type="text" name="" placeholder="Enter your task" id="taskInput">
+	<div>
+		<label>Category Selection</label>
+		<select id="categorySelection">
+			<option value="work">Work</option>
+			<option value="personal">Personal</option>
+			<option value="shopping">Shopping</option>
+		</select>
+	</div>
+	<div>
+		<label>Priority Selection</label>
+		<select id="prioritySelection">
+		    <option value="high">High</option>
+		    <option value="medium">Medium</option>
+		    <option value="low">Low</option>
+		</select>
+	</div>
+	<button id="addtaskBtn">ADD TASK</button>
+
+	<div>
+		<h2>FILTER TASKS CATEGORY</h2>
+		<select id="filterCategory">
+			<option value="all">All Categories</option>
+			<option value="work">Work</option>
+			<option value="personal">Personal</option>
+			<option value="shopping">Shopping</option>
+		</select>
+	</div>
+	<div>
+		<h2>FILTER TASKS PRIORITY</h2>
+		<select id="filterPriority">
+		    <option value="all">All Priorities</option>
+		    <option value="high">High</option>
+		    <option value="medium">Medium</option>
+		    <option value="low">Low</option>
+		</select>
+	</div>
+	<p id="taskCounter"></p> 
+	<input type="text" name="" placeholder="Search task" id="searchInput">
+	<ul id="taskList"></ul>
+	<script type="text/javascript" src="script.js"></script>
+</body>
+</html>
